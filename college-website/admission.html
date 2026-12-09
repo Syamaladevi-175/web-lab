@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Admission Form</title>
+</head>
+<body>
+  <h2>Student Admission Form</h2>
+
+  <form action="#" method="post">
+    <label>Name: <input type="text" name="name" required minlength="3" placeholder="Full name"></label><br><br>
+
+    <label>Email: <input type="email" name="email" required></label><br><br>
+
+    <label>Mobile: <input type="tel" name="mobile" pattern="[6-9][0-9]{9}" title="10-digit mobile number" required></label><br><br>
+
+    <label>DOB: <input type="date" name="dob" required></label><br><br>
+
+    <label>12th Cut-off: <input type="number" name="cutoff" min="0" max="200" step="0.01" required></label><br><br>
+
+    Gender:
+    <input type="radio" name="g" value="M" required> Male
+    <input type="radio" name="g" value="F"> Female<br><br>
+
+    <label>Course:
+      <select name="course" required>
+        <option value="">--Select--</option>
+        <option>CSE</option>
+        <option>ECE</option>
+        <option>MECH</option>
+      </select>
+    </label><br><br>
+
+    Hobbies:
+    <input type="checkbox" name="h" value="r"> Reading
+    <input type="checkbox" name="h" value="s"> Sports<br><br>
+
+    <label>Address:<br>
+      <textarea name="addr" rows="3" cols="30" required></textarea>
+    </label><br><br>
+
+    <label>Photo: <input type="file" name="photo" accept="image/*"></label><br><br>
+
+    <input type="checkbox" required> I confirm the details are correct<br><br>
+
+    <button type="submit">Apply</button>
+    <button type="reset">Clear</button>
+  </form>
+</body>
+</html>
